@@ -1,1 +1,1 @@
-Go [[home|Home]]
+[[Home|Home]]
