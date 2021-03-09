@@ -23,3 +23,5 @@ To start a development session, at the root folder of this repo,
 ```sh
 poetry shell
 ```
+
+This project uses [git-flow](https://danielkummer.github.io/git-flow-cheatsheet/) for managing development.
