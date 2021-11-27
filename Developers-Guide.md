@@ -40,3 +40,10 @@ To test interactively,
 ```sh
 poetry run python
 ```
+
+# Publish to PyPi
+
+```sh
+poetry build
+poetry publish
+```
