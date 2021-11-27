@@ -25,3 +25,18 @@ poetry shell
 ```
 
 This project uses [git-flow](https://danielkummer.github.io/git-flow-cheatsheet/) for managing development.
+
+
+# Testing
+
+If dependencies (pyproject.toml) are modified,
+
+```sh
+poetry update
+```
+
+To test interactively,
+
+```sh
+poetry run python
+```
